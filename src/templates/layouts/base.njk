@@ -6,6 +6,7 @@
 <!doctype html>
 <html lang="{{ site.lang }}" class="no-js">
   <head>
+    {% set hasThemeToggle = true %}
     {% include "includes/meta.njk" %}
     <title>{% block title %}{{ site.name }}{% endblock %}</title>
 
@@ -24,14 +25,16 @@
     {% block head %}{% endblock %}
     <link rel="stylesheet" href="/src/scss/main.scss" />
   </head>
-  <body>
+  <body{% block bodyClass %}{% endblock %}>
     <a class="skip-link" href="#main">Skip to content</a>
-    {% include "partials/header.njk" %}
+    {% block header %}{% include "partials/header.njk" %}{% endblock %}
 
     <main id="main" class="site-main portfolio{% block mainModifier %}{% endblock %}">
       {% block content %}{% endblock %}
     </main>
 
+
+    {% block footer %}{% endblock %}
 
     {# ES module entry; bundled and minified into dist/assets/ on build. #}
     <script type="module" src="/src/scripts/main.js"></script>

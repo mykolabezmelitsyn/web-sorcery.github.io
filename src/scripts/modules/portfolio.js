@@ -1,5 +1,8 @@
 export function initPortfolio() {
   const root = document.documentElement;
+  const themeToggle = document.querySelector(".theme-toggle");
+  const favicon = document.head.querySelector("[data-theme-favicon]");
+  const darkCardImages = document.querySelectorAll("[data-dark-card-image]");
   const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
   const storageKey = "portfolio-theme";
   let chosenTheme = null;
@@ -15,8 +18,16 @@ export function initPortfolio() {
 
   const applyTheme = (theme) => {
     root.dataset.theme = theme;
-    const toggle = document.querySelector(".theme-toggle");
-    if (toggle) toggle.setAttribute("aria-pressed", String(theme === "dark"));
+    for (const source of darkCardImages) {
+      source.media = theme === "dark" ? "all" : "not all";
+    }
+    if (favicon) {
+      const href = favicon.dataset[theme];
+      if (favicon.getAttribute("href") !== href) {
+        favicon.setAttribute("href", href);
+      }
+    }
+    themeToggle?.setAttribute("aria-pressed", String(theme === "dark"));
   };
 
   applyTheme(chosenTheme ?? (systemTheme.matches ? "dark" : "light"));
@@ -25,16 +36,8 @@ export function initPortfolio() {
     if (chosenTheme === null) applyTheme(event.matches ? "dark" : "light");
   });
 
-  const themeToggle = document.querySelector(".theme-toggle");
-  const menuToggle = document.querySelector(".menu-toggle");
-  const navigation = document.querySelector(".header__nav");
-  const desktop = window.matchMedia("(min-width: 48rem)");
-
-  themeToggle.hidden = false;
-  menuToggle.hidden = false;
-  applyTheme(root.dataset.theme);
-
-  themeToggle.addEventListener("click", () => {
+  if (themeToggle) themeToggle.hidden = false;
+  themeToggle?.addEventListener("click", () => {
     chosenTheme = root.dataset.theme === "dark" ? "light" : "dark";
     applyTheme(chosenTheme);
     try {
@@ -43,6 +46,13 @@ export function initPortfolio() {
       // Retain the chosen theme for this visit even if it cannot be saved.
     }
   });
+
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navigation = document.querySelector(".header__nav");
+  if (!menuToggle || !navigation) return;
+
+  const desktop = window.matchMedia("(min-width: 48rem)");
+  menuToggle.hidden = false;
 
   const setMenu = (open) => {
     menuToggle.setAttribute("aria-expanded", String(open));
@@ -83,8 +93,4 @@ export function initPortfolio() {
     if (desktop.matches && focusedToggle) navigation.querySelector("a").focus();
   });
   setMenu(false);
-
-  // GSAP ANIMATION PLACEHOLDER:
-  // After adding the CDN script tag in layouts/base.njk, initialize the first
-  // card's [data-animation-target] here. Respect prefers-reduced-motion.
 }

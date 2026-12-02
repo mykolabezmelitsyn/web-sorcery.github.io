@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
- <rect width="256" height="256" rx="52" fill="#092e2c"/>
- <path d="M52 144 C66 183 175 177 207 113 C218 92 207 80 189 81 C218 77 231 94 218 122 C184 197 65 202 47 153Z" fill="#61d6c7"/>
- <path d="M77 189 L157 95" stroke="#597e7d" stroke-width="22" stroke-linecap="round"/>
- <path d="M77 189 L157 95" stroke="#e8faf3" stroke-width="15" stroke-linecap="round"/>
- <path d="M138 117 L157 95" stroke="#ffffff" stroke-width="15" stroke-linecap="round"/>
- <path d="M168 32 Q174 66 204 73 Q174 80 168 113 Q161 81 132 73 Q163 66 168 32Z" fill="#e5fff1"/>
- <path d="M72 64 Q77 82 96 87 Q77 92 72 110 Q67 92 49 87 Q67 82 72 64Z" fill="#b4ffe4"/>
- <path d="M185 161 Q189 177 206 181 Q189 185 185 201 Q181 185 164 181 Q181 177 185 161Z" fill="#8cf1e1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <style>svg{--bg:#FFFFFF;--swoosh:#6D3FE0;--star:#E0A23A;--sparkle:#A98BFF;--wand:#FFFFFF;--tint:#EDE7FB;--outline:#1B1530;}@media (prefers-color-scheme: dark){svg{--bg:#1A1528;--swoosh:#A98BFF;--star:#F2C065;--sparkle:#D9CCFF;--wand:#FFFFFF;--tint:#EDE7FB;--outline:#7E73A0;}}</style>
+  <rect width="512" height="512" rx="112" style="fill:var(--bg)"/>
+  <path d="M96 290 C116 334 192 350 262 338 C364 322 448 262 448 202 C448 174 426 158 392 158 C418 170 428 188 422 210 C406 266 328 308 250 318 C178 326 122 316 96 290 Z" style="fill:var(--swoosh)"/>
+  <line x1="152" y1="378" x2="318" y2="190" style="stroke:var(--outline)" stroke-width="48" stroke-linecap="round"/>
+  <line x1="152" y1="378" x2="318" y2="190" style="stroke:var(--wand)" stroke-width="32" stroke-linecap="round"/>
+  <line x1="166" y1="380" x2="320" y2="206" style="stroke:var(--tint)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M145 128 Q153 167 192 175 Q153 183 145 222 Q137 183 98 175 Q137 167 145 128 Z" style="fill:var(--sparkle)"/>
+  <path d="M370 316 Q378 352 414 360 Q378 368 370 404 Q362 368 326 360 Q362 352 370 316 Z" style="fill:var(--sparkle)"/>
+  <path d="M336 62 Q350 131 410 145 Q350 159 336 228 Q322 159 262 145 Q322 131 336 62 Z" stroke-width="12" stroke-linejoin="round" style="fill:var(--star);stroke:var(--bg)"/>
 </svg>

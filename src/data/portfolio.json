@@ -1,0 +1,30 @@
+{
+  "portfolio": {
+    "projects": [
+      {
+        "name": "Lego Space",
+        "type": "Wordpress · Three.js · GSAP",
+        "image": "./portfolio/preview/lego-space-cover.png",
+        "href": "https://wordpress-1691200-6800597.cloudwaysapps.com/"
+      },
+      {
+        "name": "Lego Presentation",
+        "type": "Wordpress · Three.js · GSAP",
+        "image": "./portfolio/preview/lego-space-presentation-cover.png",
+        "href": "https://wordpress-1691200-6800597.cloudwaysapps.com/presentation/"
+      },
+      {
+        "name": "Varnelle studio",
+        "type": "Webflow · GSAP",
+        "image": "./portfolio/preview/varnelle-cover-1600x1200.png",
+        "href": "https://varnelle.webflow.io/"
+      },
+      {
+        "name": "X-Mass Globe",
+        "type": "Interactive scene · Three.js",
+        "image": "./portfolio/preview/snow-globe-cover.png",
+        "href": "./x-mass-globe.html"
+      }
+    ]
+  }
+}

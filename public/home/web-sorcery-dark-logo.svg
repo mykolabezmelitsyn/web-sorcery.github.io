@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Web Sorcery">
+  <rect width="512" height="512" rx="112" fill="#1A1528"/>
+  <path d="M96 290 C116 334 192 350 262 338 C364 322 448 262 448 202 C448 174 426 158 392 158 C418 170 428 188 422 210 C406 266 328 308 250 318 C178 326 122 316 96 290 Z" fill="#A98BFF"/>
+  <line x1="152" y1="378" x2="318" y2="190" stroke="#7E73A0" stroke-width="48" stroke-linecap="round"/>
+  <line x1="152" y1="378" x2="318" y2="190" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+  <line x1="166" y1="380" x2="320" y2="206" stroke="#EDE7FB" stroke-width="10" stroke-linecap="round"/>
+  <path d="M145 128 Q153 167 192 175 Q153 183 145 222 Q137 183 98 175 Q137 167 145 128 Z" fill="#D9CCFF"/>
+  <path d="M370 316 Q378 352 414 360 Q378 368 370 404 Q362 368 326 360 Q362 352 370 316 Z" fill="#D9CCFF"/>
+  <path d="M336 62 Q350 131 410 145 Q350 159 336 228 Q322 159 262 145 Q322 131 336 62 Z" fill="#F2C065" stroke="#1A1528" stroke-width="12" stroke-linejoin="round"/>
+</svg>

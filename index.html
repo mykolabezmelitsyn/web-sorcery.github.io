@@ -7,11 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="A personal collection of thoughtful interfaces, playful interactions, and creative coding experiments." />
 <link rel="icon" href="./favicon.ico" sizes="any" />
-<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-<link rel="icon" href="./favicon-32x32.png" type="image/png" sizes="32x32" />
-<link rel="icon" href="./favicon-16x16.png" type="image/png" sizes="16x16" />
-<link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+<link rel="icon" href="./favicon.svg" data-theme-favicon data-light="./favicon-32x32-light.png"
+      data-dark="./favicon-32x32-dark.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
 <link rel="manifest" href="./site.webmanifest" />
+<meta name="theme-color" content="#F7F5FB" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#0F0C1A" media="(prefers-color-scheme: dark)" />
     <title>Web Sorcery — Design &amp; creative development</title>
 
 
@@ -26,116 +27,132 @@
         // CSS follows the system preference when storage is unavailable.
       }
     </script>
-    <script type="module" crossorigin src="./assets/main-DzvS4wZX.js"></script>
+    <script type="module" crossorigin src="./assets/main-B3D2olgR.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/main-9TH5bNLq.css">
-
+    <link rel="stylesheet" crossorigin href="./assets/index-D4rk4RA3.css">
   </head>
-  <body>
+  <body class="home">
     <a class="skip-link" href="#main">Skip to content</a>
-<header class="header">
-      <div class="header__inner">
-        <a class="header__brand" href="#main">Web Sorcery<span class="header__dot" aria-hidden="true">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-      <circle cx="12" cy="12" r="3" fill="currentColor" stroke="none" />
-  </svg>
-</span></a>
-        <div class="header__controls">
-          <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
-            <span class="theme-toggle__icon" aria-hidden="true">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor" stroke="none" />
+  <header class="home-header">
+    <div class="home__shell home-header__inner">
+      <a class="home-header__brand" href="./index.html">Web Sorcery</a>
+      <button class="theme-toggle home-header__theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <span class="home-header__sun">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5" />
   </svg>
 </span>
-            <span class="theme-toggle__label">Dark mode</span>
-          </button>
-          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" hidden>Menu <span aria-hidden="true">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-      <path d="M5 12h14" />
-      <path class="icon__vertical" d="M12 5v14" />
+        <span class="home-header__moon">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M20 15a8 8 0 0 1-11-11 8.5 8.5 0 1 0 11 11Z" />
   </svg>
-</span></button>
-        </div>
-        <nav class="header__nav" id="main-navigation" aria-label="Main navigation">
-          <a class="header__link" href="#work">Selected work</a>
-        </nav>
-      </div>
-    </header>
+</span>
+      </button>
+    </div>
+  </header>
 
-    <main id="main" class="site-main portfolio">
-  <section class="portfolio__section" id="work" aria-labelledby="work-title">
-    <div class="portfolio__intro">
-      <p class="portfolio__eyebrow">Design & creative development</p>
-      <h1 class="portfolio__title" id="work-title">Thoughtful interfaces.<br>A little curiosity.</h1>
-      <p class="portfolio__description">A personal collection of digital experiences, quiet details, and ideas in progress.</p>
-    </div>
-    <div class="portfolio__section-heading">
-      <h2 class="portfolio__heading">Selected work</h2>
-      <span class="portfolio__count">01   <svg class="icon icon--separator" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-      <path d="M4 12h16" />
+    <main id="main" class="site-main portfolio home__main">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div>
+      <p class="home-hero__label">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z" fill="currentColor" stroke="none" />
   </svg>
- 04</span>
+ Portfolio</p>
+      <h1 id="home-title">Websites with a little <span>magic</span> in them.</h1>
+      <p class="home-hero__intro">I’m Mykola, a web developer who designs and builds fast, accessible websites. Here’s a selection of my work. Every card opens the live project.</p>
+      <div class="home-hero__actions">
+        <a class="home-button home-button--primary" href="#work">See the work   <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M12 4v16m-6-6 6 6 6-6" />
+  </svg>
+</a>
+      </div>
     </div>
-    <div class="portfolio__grid">
-      <article class="card card--animation">
-        <div class="card__image card__image--illustrated">
-          <!-- GSAP ANIMATION PLACEHOLDER: the first card's animation target. -->
-          <svg class="card__background" data-animation-target viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false">
-            <ellipse cx="200" cy="150" rx="156" ry="64" transform="rotate(-35 200 150)" />
-            <ellipse cx="200" cy="150" rx="156" ry="64" transform="rotate(35 200 150)" />
-            <circle cx="200" cy="150" r="104" />
-            <circle cx="318" cy="68" r="7" fill="currentColor" stroke="none" />
-          </svg>
-          <h3 class="card__title">
-            <a class="card__link" href="./gsap-animations.html">GSAP Animations</a>
-          </h3>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__image card__image--illustrated">
-          <svg class="card__background" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-            <path d="M139 218a96 96 0 1 1 122 0" />
-            <path d="M123 218h154l18 29a6 6 0 0 1-5 9H110a6 6 0 0 1-5-9zM110 240h180" />
-            <path d="M131 211c26-18 54-17 77-10 22 6 43 6 62-4" />
-            <path d="M201 82l-22 32h12l-25 31h15l-29 33h42v17h14v-17h42l-29-33h15l-25-31h12z" />
-            <path d="M143 101v14m-7-7h14m103-21v14m-7-7h14m5 49v12m-6-6h12" />
-            <g fill="currentColor" stroke="none">
-              <circle cx="128" cy="150" r="2.5" />
-              <circle cx="161" cy="81" r="2" />
-              <circle cx="237" cy="61" r="2" />
-              <circle cx="277" cy="119" r="2.5" />
-              <circle cx="148" cy="180" r="2" />
-              <circle cx="257" cy="178" r="2" />
-            </g>
-          </svg>
-          <h3 class="card__title">
-            <a class="card__link" href="./x-mass-globe.html">X-Mass Globe</a>
-          </h3>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__image card__image--illustrated">
-          <svg class="card__background" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false">
-            <rect x="70" y="30" width="180" height="220" rx="2" transform="rotate(-14 160 140)" />
-            <rect x="110" y="40" width="180" height="220" rx="2" />
-            <rect x="150" y="50" width="180" height="220" rx="2" transform="rotate(14 240 160)" />
-          </svg>
-          <h3 class="card__title">An independent perspective</h3>
-        </div>
-      </article>
-      <article class="card">
-        <div class="card__image card__image--illustrated">
-          <svg class="card__background" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false">
-            <rect x="46" y="42" width="308" height="216" rx="12" />
-            <path d="M46 84H354M146 84V258M146 170H354" />
-            <circle cx="66" cy="64" r="3" fill="currentColor" stroke="none" />
-            <circle cx="80" cy="64" r="3" fill="currentColor" stroke="none" />
-            <path d="M70 112H120M70 128H108M70 144H114M172 112H274M172 128H244M172 198H320M172 214H286" />
-          </svg>
-          <h3 class="card__title">Less, but more useful</h3>
-        </div>
-      </article>
+  </section>
+
+  <section class="home-work" id="work" aria-labelledby="work-title" tabindex="-1">
+    <div class="home-work__heading">
+      <h2 id="work-title">Selected work</h2>
+      <p>04 projects</p>
     </div>
+    <ul class="home-work__grid" role="list">
+        <li>
+          <a class="home-card" href="https://wordpress-1691200-6800597.cloudwaysapps.com/" target="_blank" rel="noopener">
+            <picture>
+              <img class="home-card__art" src="./assets/lego-space-cover-BmGt8o3u.png" alt="" decoding="async" />
+            </picture>
+            <div class="home-card__details">
+              <div>
+                <h3>Lego Space</h3>
+                <p>Wordpress · Three.js · GSAP</p>
+              </div>
+              <span class="home-card__arrow">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M7 17 17 7M7 7h10v10" />
+  </svg>
+</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="home-card" href="https://wordpress-1691200-6800597.cloudwaysapps.com/presentation/" target="_blank" rel="noopener">
+            <picture>
+              <img class="home-card__art" src="./assets/lego-space-presentation-cover-C3m1JXlL.png" alt="" decoding="async" />
+            </picture>
+            <div class="home-card__details">
+              <div>
+                <h3>Lego Presentation</h3>
+                <p>Wordpress · Three.js · GSAP</p>
+              </div>
+              <span class="home-card__arrow">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M7 17 17 7M7 7h10v10" />
+  </svg>
+</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="home-card" href="https://varnelle.webflow.io/" target="_blank" rel="noopener">
+            <picture>
+              <img class="home-card__art" src="./assets/varnelle-cover-1600x1200-BGAS3GxU.png" alt="" decoding="async" />
+            </picture>
+            <div class="home-card__details">
+              <div>
+                <h3>Varnelle studio</h3>
+                <p>Webflow · GSAP</p>
+              </div>
+              <span class="home-card__arrow">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M7 17 17 7M7 7h10v10" />
+  </svg>
+</span>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="home-card" href="./x-mass-globe.html" target="_blank" rel="noopener">
+            <picture>
+              <img class="home-card__art" src="./assets/snow-globe-cover-CwsEA6Lb.png" alt="" decoding="async" />
+            </picture>
+            <div class="home-card__details">
+              <div>
+                <h3>X-Mass Globe</h3>
+                <p>Interactive scene · Three.js</p>
+              </div>
+              <span class="home-card__arrow">  <svg class="icon" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M7 17 17 7M7 7h10v10" />
+  </svg>
+</span>
+            </div>
+          </a>
+        </li>
+    </ul>
   </section>
     </main>
 
+
+  <footer class="home-footer" id="contact" tabindex="-1">
+    <div class="home__shell home-footer__inner">
+      <small>© 2026 Web Sorcery</small>
+      <a href="https://github.com/mykolabezmelitsyn">GitHub</a>
+    </div>
+  </footer>
 
 
   </body>
