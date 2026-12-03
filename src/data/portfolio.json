@@ -20,6 +20,12 @@
         "href": "https://varnelle.webflow.io/"
       },
       {
+        "name": "Solorbis",
+        "type": "GSAP · Three.js",
+        "image": "./portfolio/preview/solorbis-preview-1600x1200.png",
+        "href": "https://wordpress-1691200-6818800.cloudwaysapps.com/"
+      },
+      {
         "name": "X-Mass Globe",
         "type": "Interactive scene · Three.js",
         "image": "./portfolio/preview/snow-globe-cover.png",
