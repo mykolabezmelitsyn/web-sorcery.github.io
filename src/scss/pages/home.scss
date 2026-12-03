@@ -8,37 +8,35 @@
 
 @mixin dark-home {
   color-scheme: dark;
-  --color-background: #0f0c1a;
-  --color-text: #eeeaf7;
-  --color-muted: #a79fbd;
-  --color-border: #282240;
-  --color-surface: #1a1528;
-  --color-accent: #a98bff;
-  --home-accent-hover: #bfa6ff;
-  --home-accent-soft: #2a2150;
-  --home-gold: #f2c065;
-  --home-on-accent: var(--color-background);
-  --home-logo: url("/home/web-sorcery-dark-logo.svg");
-  --home-hero: url("/home/hero-dark.webp");
+  --color-background: var(--home-midnight);
+  --color-text: #f2f4f8;
+  --color-muted: #9aa1b2;
+  --color-border: #242836;
+  --color-surface: #12141c;
+  --home-accent-text: #6b95ff;
+  --home-accent-soft: #14214a;
+  --home-surface-secondary: #1a1d28;
 }
 
 .home {
   color-scheme: light;
-  --color-background: #f7f5fb;
-  --color-text: #1b1530;
-  --color-muted: #5d5670;
-  --color-border: #e4dfee;
-  --color-surface: #fff;
-  --color-accent: #6d3fe0;
-  --home-accent-hover: #5a2fcb;
-  --home-accent-soft: #ede7fb;
-  --home-gold: #b7791f;
-  --home-on-accent: var(--color-surface);
-  --home-logo: url("/home/web-sorcery-light-logo.svg");
-  --home-hero: url("/home/hero-light.webp");
+  --home-midnight: #090a10;
+  --home-spark: #ff7a1a;
+  --home-on-accent: #fff;
+  // The exact accent falls just below 4.5:1 against white.
+  --home-button-accent: color-mix(in srgb, var(--color-accent) 99%, var(--home-midnight));
+  --color-background: #f6f7fb;
+  --color-text: var(--home-midnight);
+  --color-muted: #545a6b;
+  --color-border: #e1e5ef;
+  --color-surface: var(--home-on-accent);
+  --color-accent: #2f6bff;
+  --home-accent-text: #1f55e0;
+  --home-accent-soft: #e4ecff;
+  --home-surface-secondary: #edf1fb;
   --home-gutter: 1.375rem;
   --home-width: 71rem;
-  --home-shadow: 0 0.5rem 1.5rem color-mix(in srgb, #1b1530 8%, transparent);
+  --home-shadow: 0 0.5rem 1.5rem color-mix(in srgb, var(--home-midnight) 8%, transparent);
 
   font-family: Geist, system-ui, sans-serif;
 }
@@ -83,14 +81,14 @@
   letter-spacing: -0.035em;
   text-decoration: none;
 
-  &::before {
-    content: "";
+  .home-mark {
+    display: block;
     flex: 0 0 auto;
     width: 2.5rem;
     aspect-ratio: 1;
     border: 1px solid var(--color-border);
     border-radius: 0.75rem;
-    background: var(--home-logo) center / cover;
+    background: var(--color-surface);
   }
 }
 
@@ -132,9 +130,33 @@
     letter-spacing: -0.043em;
 
     span {
-      color: var(--color-accent);
+      color: var(--home-accent-text);
     }
   }
+}
+
+.home-hero__mark {
+  display: none;
+}
+
+.home-mark__orbit {
+  fill: var(--color-accent);
+}
+
+.home-mark__outline {
+  stroke: var(--color-muted);
+}
+
+.home-mark__wand {
+  stroke: var(--home-on-accent);
+}
+
+.home-mark__sparkle {
+  fill: var(--home-accent-text);
+}
+
+.home-mark__spark {
+  fill: var(--home-spark);
 }
 
 .home-hero__label {
@@ -144,7 +166,7 @@
   margin: 0;
   padding: 0.4rem 0.8rem;
   border-radius: 2rem;
-  color: var(--color-accent);
+  color: var(--home-accent-text);
   background: var(--home-accent-soft);
   font-size: 0.75rem;
   font-weight: 600;
@@ -152,7 +174,7 @@
   text-transform: uppercase;
 
   .icon {
-    color: var(--home-gold);
+    color: var(--home-spark);
   }
 }
 
@@ -197,13 +219,14 @@
 }
 
 .home-button--primary {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
+  border-color: var(--home-button-accent);
+  background: var(--home-button-accent);
   color: var(--home-on-accent);
 
   &:hover {
-    border-color: var(--home-accent-hover);
-    background: var(--home-accent-hover);
+    border-color: var(--home-spark);
+    background: var(--home-spark);
+    color: var(--home-midnight);
   }
 }
 
@@ -272,7 +295,7 @@
   aspect-ratio: 1.6;
   border-radius: 0.75rem;
   object-fit: cover;
-  background: var(--home-accent-soft);
+  background: var(--home-surface-secondary);
 }
 
 .home-card__details {
@@ -396,14 +419,15 @@
       margin-bottom: 1.9rem;
     }
 
-    &::after {
-      content: "";
+    .home-hero__mark {
+      display: block;
       width: 94%;
       max-width: 20.75rem;
       aspect-ratio: 1;
       justify-self: start;
       margin-top: -1.25rem;
-      background: var(--home-hero) center / contain no-repeat;
+      border-radius: 50%;
+      background: var(--home-accent-soft);
     }
   }
 

@@ -1,5 +1,6 @@
 {% extends "layouts/base.njk" %}
 {% from "includes/icons.njk" import icon %}
+{% from "includes/home-mark.njk" import homeMark %}
 
 {% block bodyClass %} class="home"{% endblock %}
 {% block mainModifier %} home__main{% endblock %}
@@ -10,7 +11,7 @@
 {% block header %}
   <header class="home-header">
     <div class="home__shell home-header__inner">
-      <a class="home-header__brand" href="./index.html">Web Sorcery</a>
+      <a class="home-header__brand" href="./index.html">{{ homeMark() }} Web Sorcery</a>
       <button class="theme-toggle home-header__theme" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
         <span class="home-header__sun">{{ icon("sun") }}</span>
         <span class="home-header__moon">{{ icon("moon") }}</span>
@@ -29,6 +30,7 @@
         <a class="home-button home-button--primary" href="#work">See the work {{ icon("arrow-down") }}</a>
       </div>
     </div>
+    {{ homeMark("home-hero__mark") }}
   </section>
 
   <section class="home-work" id="work" aria-labelledby="work-title" tabindex="-1">
