@@ -6,6 +6,7 @@
 {% block mainModifier %} home__main{% endblock %}
 {% block head %}
   <link rel="stylesheet" href="/src/scss/pages/home.scss" />
+  <script type="module" src="/src/scripts/modules/project-dialog.js"></script>
 {% endblock %}
 
 {% block header %}
@@ -25,9 +26,10 @@
     <div>
       <p class="home-hero__label">{{ icon("sparkle") }} Portfolio</p>
       <h1 id="home-title">Websites with a little <span>magic</span> in them.</h1>
-      <p class="home-hero__intro">I’m Mykola, a web developer who designs and builds fast, accessible websites. Here’s a selection of my work. Every card opens the live project.</p>
+      <p class="home-hero__intro">I’m Mykola, a web developer who designs and builds fast, accessible websites. Here’s a selection of my work.</p>
       <div class="home-hero__actions">
         <a class="home-button home-button--primary" href="#work">See the work {{ icon("arrow-down") }}</a>
+        <a class="home-button" href="mailto:mykola.bezmelitsyn@gmail.com">Contact me</a>
       </div>
     </div>
     {{ homeMark("home-hero__mark") }}
@@ -41,25 +43,43 @@
     <ul class="home-work__grid" role="list">
       {% for project in portfolio.projects %}
         <li>
-          <a class="home-card" href="{{ project.href }}" target="_blank" rel="noopener">
+          {% if project.dialog %}
+            <button class="home-card home-card--preview" type="button" lang="{{ project.lang }}"
+                    aria-haspopup="dialog" data-project-dialog="{{ project.dialog }}">
+          {% else %}
+            <a class="home-card" href="{{ project.href }}" target="_blank" rel="noopener">
+          {% endif %}
             <picture>
               {% if project.imageDark %}
                 <source srcset="{{ project.imageDark }}" media="(prefers-color-scheme: dark)" data-dark-card-image />
               {% endif %}
               <img class="home-card__art" src="{{ project.image | replace('./', '/', 1) }}" alt="" decoding="async" />
             </picture>
-            <div class="home-card__details">
-              <div>
-                <h3>{{ project.name }}</h3>
-                <p>{{ project.type }}</p>
+          {% if project.dialog %}
+              <span class="home-card__details">
+                <span>
+                  <span class="home-card__name">{{ project.name }}</span>
+                  <span class="home-card__type">{{ project.type }}</span>
+                </span>
+                <span class="home-card__arrow">{{ icon("plus") }}</span>
+              </span>
+            </button>
+          {% else %}
+              <div class="home-card__details">
+                <div>
+                  <h3 class="home-card__name">{{ project.name }}</h3>
+                  <p class="home-card__type">{{ project.type }}</p>
+                </div>
+                <span class="home-card__arrow">{{ icon("arrow-up-right") }}</span>
               </div>
-              <span class="home-card__arrow">{{ icon("arrow-up-right") }}</span>
-            </div>
-          </a>
+            </a>
+          {% endif %}
         </li>
       {% endfor %}
     </ul>
   </section>
+
+  {% include "partials/medvault.njk" %}
 {% endblock %}
 
 {% block footer %}

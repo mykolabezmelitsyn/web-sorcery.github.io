@@ -1,0 +1,1 @@
+import"./main-B3D2olgR.js";for(let e of document.querySelectorAll(`[data-project-dialog]`)){let t=document.getElementById(e.dataset.projectDialog);e.addEventListener(`click`,()=>{t.showModal(),t.scrollTop=0}),t.addEventListener(`close`,()=>e.focus())}

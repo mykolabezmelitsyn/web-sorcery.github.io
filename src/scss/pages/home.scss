@@ -305,20 +305,22 @@
   align-items: center;
   gap: 0.75rem;
   padding: 0.95rem 0.625rem 0.75rem;
+}
 
-  h3 {
-    margin: 0 0 0.15rem;
-    font-size: 1.2rem;
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.025em;
-  }
+.home-card__name {
+  display: block;
+  margin: 0 0 0.15rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
 
-  p {
-    margin: 0;
-    color: var(--color-muted);
-    font-size: 0.875rem;
-  }
+.home-card__type {
+  display: block;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
 }
 
 .home-card__arrow {
@@ -328,6 +330,96 @@
   place-items: center;
   border: 1px solid var(--color-border);
   border-radius: 50%;
+}
+
+.home-card--preview {
+  width: 100%;
+  color: var(--color-text);
+  text-align: start;
+
+  .home-card__art {
+    object-fit: contain;
+    background: #f5f2ec;
+  }
+}
+
+html:has(.home-project[open]) {
+  overflow: hidden;
+}
+
+.home-project {
+  width: min(calc(100% - 2rem), 54rem);
+  max-height: calc(100% - 2rem);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scroll-padding-block-start: 5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1.25rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+
+  &::backdrop {
+    background: rgb(9 10 16 / 72%);
+  }
+}
+
+.home-project__header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem clamp(1rem, 4vw, 2rem);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+
+  h2 {
+    margin: 0;
+  }
+}
+
+.home-project__content {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 2rem);
+
+  h3,
+  h4,
+  p,
+  figure {
+    margin: 0;
+  }
+
+  h4 {
+    margin-block-start: 0.75rem;
+    font-weight: 600;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 0.75rem;
+  }
+
+  figcaption {
+    margin-top: 0.5rem;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+  }
+}
+
+.home-project__phone-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 3vw, 1.5rem);
+  width: min(100%, 40rem);
+  justify-self: center;
 }
 
 .home-footer {
